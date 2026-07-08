@@ -1,0 +1,10 @@
+[package]
+name = "oganai-daemon"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+anyhow = "1"
+dirs = "6"
+oganai-core = { path = "../oganai-core" }
+

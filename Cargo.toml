@@ -1,0 +1,6 @@
+[workspace]
+members = [
+"oganai-core", 
+"oganai-cli", 
+"oganai-daemon", 
+"oganai-web"]

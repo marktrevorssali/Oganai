@@ -1,0 +1,5 @@
+target/
+**/*.db
+**/oganai.db
+**/node_modules/
+*.log

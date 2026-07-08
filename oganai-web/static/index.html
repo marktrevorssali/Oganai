@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Oganai Dashboard</title>
+  <link rel="stylesheet" href="static/style.css" />
+  <script src="static/main.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Oganai Dashboard (Read-only)</h1>
+    <div class="row">
+      <label>DB Path: <input id="dbpath" value="../oganai.db" size="60"></label>
+      <button id="refresh">Refresh</button>
+    </div>
+    <div class="grid">
+      <section>
+        <h2>Rules</h2>
+        <pre id="rules">(press Refresh)</pre>
+      </section>
+      <section>
+        <h2>Proposed Moves</h2>
+        <pre id="propose">(press Refresh)</pre>
+      </section>
+      <section>
+        <h2>Duplicate Groups</h2>
+        <pre id="dedup">(press Refresh)</pre>
+      </section>
+      <section>
+        <h2>Dormant Files</h2>
+        <pre id="dormant">(press Refresh)</pre>
+      </section>
+    </div>
+  </div>
+</body>
+</html>
